@@ -3,7 +3,7 @@
   <!-- LOGO ALANI -->
   <img src="https://via.placeholder.com/120x120/111317/e6edf3?text=S" alt="sworsxd logo" width="110" />
 
-  <h1>sworsxd</h1>
+  <h1>Flowanny</h1>
   <p><strong>Software Developer</strong> · <em>User-Mode Bypass &amp; Anti-Cheat Engineering</em></p>
 
   <!-- TYPING ANIMATION -->
