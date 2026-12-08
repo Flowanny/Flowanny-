@@ -4,7 +4,7 @@
   <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=700&size=32&duration=1&pause=999999&color=9D00FF&center=true&vCenter=true&width=400&lines=Flowanny" alt="Typing Animation" />
 </h1>
 
-  <p><strong>Software Developer</strong> · <em>User-Mode Bypass &amp; Anti-Cheat Engineering</em></p>
+  <p><strong>Software Developer</strong> · <em>User-Mode Bypass &amp; Anti-Cheat Engineering</em  &amp; BYPASS+DEV  &amp; C+WINDOWS+INTERNALS+ &amp; REVERSE+ENGINEERING></p>
 
   <!-- TYPING ANIMATION -->
   <a href="https://git.io/typing-svg">
