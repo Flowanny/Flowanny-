@@ -1,9 +1,9 @@
 <div align="center">
 
-  <!-- LOGO ALANI -->
-  <img src="c0ef424a.jpeg" alt="Flowanny logo" width="116" />
+ <h1>
+  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=700&size=32&duration=1&pause=999999&color=9D00FF&center=true&vCenter=true&width=400&lines=Flowanny" alt="Typing Animation" />
+</h1>
 
-  <h1>Flowanny</h1>
   <p><strong>Software Developer</strong> · <em>User-Mode Bypass &amp; Anti-Cheat Engineering</em></p>
 
   <!-- TYPING ANIMATION -->
