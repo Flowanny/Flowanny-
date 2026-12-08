@@ -1,8 +1,5 @@
 <div align="center">
 
-  <!-- LOGO ALANI -->
-  <img src="c0ef424a.jpeg" alt="Flowanny logo" width="120" />
-
   <!-- ANA BAŞLIK (FLOWANNY - MOR) -->
   <h1>
     <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=700&size=34&duration=1&pause=999999&color=9D00FF&center=true&vCenter=true&width=420&lines=Flowanny" alt="Flowanny" />
